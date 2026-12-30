@@ -1,0 +1,9 @@
+Test Case,Input,Expected Result,Observed Result,Status,Evidence
+
+TC01,GET /summary,200 Success - All customer summaries,200 Success - 5 customers displayed,PASS,01_all_customers.png
+
+TC02,GET /summary?customer_code=Customer%20Code%201,200 Success - Single customer summary,200 Success - Customer Code 1 displayed,PASS,02_single_customer.png
+
+TC03,GET /summary?customer_code=Customer%20Code%2099,404 Not Found - Customer not found,404 Not Found - Customer not found,PASS,03_invalid_customer.png
+
+TC04,GET /summary?customer_code=,400 Bad Request - Customer code cannot be empty,400 Bad Request - Customer code cannot be empty,PASS,04_empty_customer.png
